@@ -29,13 +29,16 @@ dependencies = [
 
 [project.optional-dependencies]
 visualization = ["contourpy>=1.2", "matplotlib>=3.8"]
-dev = ["black>=24"]
+test = ["pytest>=8"]
+dev = ["neural-medial-axis[test]", "black>=24"]
 
 [project.scripts]
 medial-axis = "neural_medial_axis.cli:main"
 
 [project.urls]
 Repository = "https://github.com/iamsalvatore/neural-medial-axis"
+Issues = "https://github.com/iamsalvatore/neural-medial-axis/issues"
+Changelog = "https://github.com/iamsalvatore/neural-medial-axis/blob/main/CHANGELOG.md"
 
 [tool.setuptools.dynamic]
 version = { attr = "neural_medial_axis.__version__" }
@@ -45,6 +48,9 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 neural_medial_axis = ["default.toml", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
 
 [tool.black]
 line-length = 100
