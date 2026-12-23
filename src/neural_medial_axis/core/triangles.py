@@ -33,16 +33,19 @@ def split_in_four(triangles: torch.Tensor) -> torch.Tensor:
     return torch.cat([torch.stack(part, dim=1) for part in parts])
 
 
-def winding_numbers(points: torch.Tensor, triangles: torch.Tensor) -> torch.Tensor:
-    """How often ``(F, 3, 3)`` triangles wrap around each of ``(P, 3)`` points.
+def winding_numbers(
+    points: torch.Tensor, triangles: torch.Tensor, weights: torch.Tensor | float = 1.0
+) -> torch.Tensor:
+    """How often triangles wrap around each of ``(P, 3)`` points.
 
-    Sums the signed solid angles of all triangles (van Oosterom and Strackee, 1983).
+    The triangles are ``(F, 3, 3)``, or ``(P, F, 3, 3)`` if every point has its own. Sums their
+    signed solid angles (van Oosterom and Strackee, 1983), times the weights.
     """
-    a, b, c = (corner[None] - points[:, None] for corner in triangles.unbind(dim=1))
+    a, b, c = (corner - points[:, None] for corner in triangles.unbind(dim=-2))
     la, lb, lc = a.norm(dim=-1), b.norm(dim=-1), c.norm(dim=-1)
     volume = dot(a, torch.linalg.cross(b, c))
     scale = la * lb * lc + dot(a, b) * lc + dot(b, c) * la + dot(c, a) * lb
-    return torch.atan2(volume, scale).sum(dim=1) / (2 * math.pi)
+    return (weights * torch.atan2(volume, scale)).sum(dim=1) / (2 * math.pi)
 
 
 def closest_points(points: torch.Tensor, triangles: torch.Tensor) -> torch.Tensor:
