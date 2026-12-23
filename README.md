@@ -1,5 +1,6 @@
 # Medial axis from a neural signed distance field
 
+[![Tests](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569849.svg)](https://doi.org/10.5281/zenodo.25569849)
 
 ![A mesh, its neural SDF during training, rays traced to the sign flip, and the resulting medial axis](docs/images/extraction.gif)
@@ -50,8 +51,7 @@ Python 3.11 or newer is required.
 pip install "neural-medial-axis[visualization] @ git+https://github.com/iamsalvatore/neural-medial-axis.git"
 ```
 
-The `visualization` extra adds the figures and animations. To work on the code, clone the repository
-and run `pip install -e ".[visualization,dev]"`.
+The `visualization` extra adds the figures and animations.
 
 The package runs on any GPU that PyTorch supports and picks it automatically. `--device` overrides
 the choice.
@@ -149,6 +149,20 @@ src/neural_medial_axis/
 ├── evaluation/       known shapes, accuracy measurements
 └── visualization/    figures and animation
 ```
+
+## Tests and contributions
+
+The unit tests compare the results with shapes whose medial axis is known. To run them, clone the repository and
+enter:
+
+```bash
+pip install -e ".[visualization,dev]"
+pytest
+```
+
+Please [open an issue](https://github.com/iamsalvatore/neural-medial-axis/issues) for questions and problems.
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to change the code, and [CHANGELOG.md](CHANGELOG.md)
+lists the changes in each version.
 
 ## Citation
 
