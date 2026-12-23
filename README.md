@@ -10,6 +10,16 @@ the surface, such as the centre line of a branch. We train a neural network to r
 distance field (SDF) of a mesh, sphere trace rays inward from the surface through this field, and
 place the medial axis where the gradient of the field flips sign along a ray.
 
+## When to use it
+
+Use it if you need the medial axis itself, with the inscribed radius at every point: to measure the
+thickness of a shape or to describe its form. The points do not lie on a grid, so their accuracy is not
+limited by a voxel size.
+
+If you only need the centre lines of a branching shape, use
+[mesh-skeleton](https://github.com/iamsalvatore/mesh-skeleton). It takes seconds on a processor and
+needs no training, but its result has no sheets.
+
 ## How it works
 
 ![One ray traced through a branch until the gradient flips](docs/images/sphere_tracing.gif)
