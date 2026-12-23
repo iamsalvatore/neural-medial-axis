@@ -1,0 +1,35 @@
+# Default settings. Copy this file, edit it, and pass it with --config.
+# Lengths in [training] and [tracing] are fractions of half the mesh's longest side.
+
+seed = 0
+
+[training]
+width = 512                     # neurons per hidden layer
+depth = 5                       # hidden layers
+frequency = 30.0                # sine frequency of the first layers
+steps = 8000
+warmup_steps = 100
+batch_size = 8192
+learning_rate = 1e-3            # hidden weight matrices (Muon)
+other_learning_rate = 1e-4      # first layer, output layer and biases (Adam)
+value_weight = 30.0             # weight of the distance error against the gradient error
+n_surface = 200000              # training points on the surface
+n_interior = 500000             # training points along inward normals
+n_volume = 150000               # training points in the whole bounding box
+interior_depths = [1e-3, 1.0]   # range of the inward offsets
+
+[tracing]
+n_rays = 1000000
+step_scale = 0.7                # fraction of the distance advanced per step, below 1
+min_step = 2e-4
+max_steps = 128
+bisection_steps = 12
+projection_steps = 3
+contact_relative = 0.03         # allowed gap between inscribed ball and seed, relative
+contact_absolute = 1e-3         # and absolute
+
+[skeleton]                      # lengths in units of the local inscribed radius
+node_spacing = 0.2
+branch_reach = 3.0              # shorter side branches are dropped
+neighbours = 12
+smoothing_steps = 10

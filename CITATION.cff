@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: Medial axis from a neural signed distance field
+type: software
+authors:
+  - family-names: Esposito
+    given-names: Salvatore
+version: 0.2.0
+date-released: 2026-12-23
+license: Apache-2.0
+doi: 10.5281/zenodo.25569849
+repository-code: https://github.com/iamsalvatore/neural-medial-axis
+abstract: >-
+  Extracts the medial axis and a connected skeleton of a triangle mesh by sphere tracing its neural
+  signed distance field until the gradient flips sign.
+keywords:
+  - medial axis
+  - skeleton
+  - signed distance field
+  - neural SDF
+  - sphere tracing
