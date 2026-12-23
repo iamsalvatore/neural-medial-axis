@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Esposito
     given-names: Salvatore
-version: 0.2.0
+version: 0.3.0
 date-released: 2026-12-23
 license: Apache-2.0
 doi: 10.5281/zenodo.25569849

@@ -58,7 +58,7 @@ solid, along the route with the largest radii.
 Python 3.11 or newer is required.
 
 ```bash
-pip install "neural-medial-axis[visualization] @ git+https://github.com/iamsalvatore/neural-medial-axis.git"
+pip install "neural-medial-axis[visualization]"
 ```
 
 The `visualization` extra adds the figures and animations.
@@ -134,8 +134,8 @@ values are percentages of the largest inscribed radius.
 |---|---|---|---|---|
 | Sphere | 0.05 | 0.10 | 0.00 | 0.24 |
 | Capsule | 0.08 | 0.21 | 0.03 | 0.44 |
-| Torus | 0.10 | 0.19 | 0.08 | 0.63 |
-| Slab | 0.23 | 0.88 | 1.63 | 0.07 |
+| Torus | 0.10 | 0.19 | 0.08 | 0.62 |
+| Slab | 0.23 | 0.92 | 1.64 | 0.07 |
 
 The coverage gap is the largest distance from the known axis to the nearest extracted point. For the
 slab it covers the central sheet. `medial-axis verify data/tree_mesh.ply` repeats all
