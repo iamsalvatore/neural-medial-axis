@@ -108,7 +108,7 @@ If you use this code, or build on it, please cite this repository:
 ```bibtex
 @software{esposito2026neuralmedialaxis,
   author    = {Esposito, Salvatore},
-  title     = {Medial axis from a neural signed distance field},
+  title     = {Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25569849},

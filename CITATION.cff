@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use this code, please cite it as below.
-title: Medial axis from a neural signed distance field
+title: Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields
 type: software
 authors:
   - family-names: Esposito
