@@ -1,5 +1,5 @@
-Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields
+Medial Axes by Sphere Tracing Neural Signed Distance Fields
 Copyright 2026 Salvatore Esposito
 
 This product includes software developed by Salvatore Esposito.
-Original source: https://github.com/iamsalvatore/neural-medial-axis
+Original source: https://github.com/iamsalvatore/medial-axis-tracing

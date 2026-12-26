@@ -1,6 +1,6 @@
-# Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields
+# Medial Axes by Sphere Tracing Neural Signed Distance Fields
 
-[![Tests](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml)
+[![Tests](https://github.com/iamsalvatore/medial-axis-tracing/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsalvatore/medial-axis-tracing/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569849.svg)](https://doi.org/10.5281/zenodo.25569849)
 
 ![A mesh, its neural SDF during training, rays traced to the sign flip, and the resulting medial axis](docs/images/extraction.gif)
@@ -17,7 +17,7 @@ thickness of a shape or to describe its form. The points do not lie on a grid, s
 limited by a voxel size.
 
 If you only need the centre lines of a branching shape, use
-[mesh-skeleton](https://github.com/iamsalvatore/mesh-skeleton). It takes seconds on a processor and
+[mesh-skeleton](https://github.com/iamsalvatore/curve-skeleton-thinning). It takes seconds on a processor and
 needs no training, but its result has no sheets.
 
 ## How it works
@@ -170,7 +170,7 @@ pip install -e ".[visualization,dev]"
 pytest
 ```
 
-Please [open an issue](https://github.com/iamsalvatore/neural-medial-axis/issues) for questions and problems.
+Please [open an issue](https://github.com/iamsalvatore/medial-axis-tracing/issues) for questions and problems.
 [CONTRIBUTING.md](CONTRIBUTING.md) explains how to change the code, and [CHANGELOG.md](CHANGELOG.md)
 lists the changes in each version.
 
@@ -181,11 +181,11 @@ If you use this code, or build on it, please cite this repository:
 ```bibtex
 @software{esposito2026neuralmedialaxis,
   author    = {Esposito, Salvatore},
-  title     = {Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields},
+  title     = {Medial Axes by Sphere Tracing Neural Signed Distance Fields},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25569849},
-  url       = {https://github.com/iamsalvatore/neural-medial-axis}
+  url       = {https://github.com/iamsalvatore/medial-axis-tracing}
 }
 ```
 

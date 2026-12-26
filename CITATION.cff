@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use this code, please cite it as below.
-title: Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields
+title: Medial Axes by Sphere Tracing Neural Signed Distance Fields
 type: software
 authors:
   - family-names: Esposito
@@ -9,7 +9,7 @@ version: 0.3.0
 date-released: 2026-12-23
 license: Apache-2.0
 doi: 10.5281/zenodo.25569849
-repository-code: https://github.com/iamsalvatore/neural-medial-axis
+repository-code: https://github.com/iamsalvatore/medial-axis-tracing
 abstract: >-
   Extracts the medial axis and a connected skeleton of a triangle mesh by sphere tracing its neural
   signed distance field until the gradient flips sign.

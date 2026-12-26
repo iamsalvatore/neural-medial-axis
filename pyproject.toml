@@ -36,9 +36,9 @@ dev = ["neural-medial-axis[test]", "black>=24"]
 medial-axis = "neural_medial_axis.cli:main"
 
 [project.urls]
-Repository = "https://github.com/iamsalvatore/neural-medial-axis"
-Issues = "https://github.com/iamsalvatore/neural-medial-axis/issues"
-Changelog = "https://github.com/iamsalvatore/neural-medial-axis/blob/main/CHANGELOG.md"
+Repository = "https://github.com/iamsalvatore/medial-axis-tracing"
+Issues = "https://github.com/iamsalvatore/medial-axis-tracing/issues"
+Changelog = "https://github.com/iamsalvatore/medial-axis-tracing/blob/main/CHANGELOG.md"
 
 [tool.setuptools.dynamic]
 version = { attr = "neural_medial_axis.__version__" }

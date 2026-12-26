@@ -1,9 +1,9 @@
-# Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields
+# Medial Axes by Sphere Tracing Neural Signed Distance Fields
 
-[![Tests](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml)
+[![Tests](https://github.com/iamsalvatore/medial-axis-tracing/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsalvatore/medial-axis-tracing/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569849.svg)](https://doi.org/10.5281/zenodo.25569849)
 
-![A mesh, its neural SDF during training, rays traced to the sign flip, and the resulting medial axis](https://raw.githubusercontent.com/iamsalvatore/neural-medial-axis/main/docs/images/extraction.gif)
+![A mesh, its neural SDF during training, rays traced to the sign flip, and the resulting medial axis](https://raw.githubusercontent.com/iamsalvatore/medial-axis-tracing/main/docs/images/extraction.gif)
 
 The medial axis of a solid is the set of interior points that have two or more closest points on
 the surface, such as the centre line of a branch. We train a neural network to represent the signed
@@ -17,7 +17,7 @@ thickness of a shape or to describe its form. The points do not lie on a grid, s
 limited by a voxel size.
 
 If you only need the centre lines of a branching shape, use
-[mesh-skeleton](https://github.com/iamsalvatore/mesh-skeleton). It takes seconds on a processor and
+[mesh-skeleton](https://github.com/iamsalvatore/curve-skeleton-thinning). It takes seconds on a processor and
 needs no training, but its result has no sheets.
 
 ## How it works
@@ -31,7 +31,7 @@ needs no training, but its result has no sheets.
 4. **Contact test.** We keep the point if the largest ball around it still touches the start of the ray.
 5. **Skeleton.** We link neighbouring points and connect every branch tip to the thickest point.
 
-The [README on GitHub](https://github.com/iamsalvatore/neural-medial-axis#how-it-works) gives the formulas.
+The [README on GitHub](https://github.com/iamsalvatore/medial-axis-tracing#how-it-works) gives the formulas.
 
 ## Installation
 
@@ -61,7 +61,7 @@ We have run it on an NVIDIA GPU and on a processor. AMD and Apple GPUs have not 
 medial-axis extract mesh.ply --out results --animation
 ```
 
-The [example tree](https://github.com/iamsalvatore/neural-medial-axis/blob/main/data/tree_mesh.ply), with 14,000 triangles, takes less than two minutes on an NVIDIA RTX 4090. The
+The [example tree](https://github.com/iamsalvatore/medial-axis-tracing/blob/main/data/tree_mesh.ply), with 14,000 triangles, takes less than two minutes on an NVIDIA RTX 4090. The
 command writes:
 
 | File | Content |
@@ -99,7 +99,7 @@ values are percentages of the largest inscribed radius.
 
 The coverage gap is the largest distance from the known axis to the nearest extracted point. For the
 slab it covers the central sheet. `medial-axis verify mesh.ply` repeats all
-measurements, and [`docs/metrics.json`](https://github.com/iamsalvatore/neural-medial-axis/blob/main/docs/metrics.json) holds the full results.
+measurements, and [`docs/metrics.json`](https://github.com/iamsalvatore/medial-axis-tracing/blob/main/docs/metrics.json) holds the full results.
 
 ## Citation
 
@@ -108,14 +108,14 @@ If you use this code, or build on it, please cite this repository:
 ```bibtex
 @software{esposito2026neuralmedialaxis,
   author    = {Esposito, Salvatore},
-  title     = {Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields},
+  title     = {Medial Axes by Sphere Tracing Neural Signed Distance Fields},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25569849},
-  url       = {https://github.com/iamsalvatore/neural-medial-axis}
+  url       = {https://github.com/iamsalvatore/medial-axis-tracing}
 }
 ```
 
 ## License
 
-[Apache License 2.0](https://github.com/iamsalvatore/neural-medial-axis/blob/main/LICENSE)
+[Apache License 2.0](https://github.com/iamsalvatore/medial-axis-tracing/blob/main/LICENSE)

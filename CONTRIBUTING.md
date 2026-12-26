@@ -2,7 +2,7 @@
 
 ## Questions and problems
 
-Please [open an issue](https://github.com/iamsalvatore/neural-medial-axis/issues) to ask a question, report a
+Please [open an issue](https://github.com/iamsalvatore/medial-axis-tracing/issues) to ask a question, report a
 problem or suggest a change. For a problem, include
 
 - the command or code you ran and the full error message,
@@ -14,8 +14,8 @@ problem or suggest a change. For a problem, include
 Python 3.11 or newer is required.
 
 ```bash
-git clone https://github.com/iamsalvatore/neural-medial-axis.git
-cd neural-medial-axis
+git clone https://github.com/iamsalvatore/medial-axis-tracing.git
+cd medial-axis-tracing
 pip install -e ".[visualization,dev]"
 pytest
 ```
