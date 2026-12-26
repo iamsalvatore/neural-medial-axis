@@ -1,4 +1,4 @@
-# Medial axis from a neural signed distance field
+# Extracting the Medial Axis by Sphere Tracing Neural Signed Distance Fields
 
 [![Tests](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsalvatore/neural-medial-axis/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569849.svg)](https://doi.org/10.5281/zenodo.25569849)

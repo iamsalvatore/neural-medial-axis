@@ -1,4 +1,4 @@
-"""Medial axis and skeleton of a triangle mesh from a neural signed distance field.
+"""Extracts the medial axis and skeleton of a triangle mesh by sphere tracing its neural SDF.
 
 axis = MedialAxisExtractor().extract(MeshDistance(mesh))
 axis.save("results")
